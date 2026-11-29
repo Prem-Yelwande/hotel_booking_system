@@ -92,6 +92,7 @@ After running `seed_data.py`, you can test the application using:
 - SQLite is perfect for local development and demos; switch to PostgreSQL for production.
 - Always back up your database before making major model changes.
 - This project is intended for educational and demonstration purposes only.
+- Room availability is calculated in `bookings/models.py` via the `is_available` method on the `Room` model.
 
 ## Development Tips
 
@@ -147,4 +148,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
