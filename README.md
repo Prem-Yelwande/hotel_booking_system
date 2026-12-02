@@ -112,6 +112,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** Run the test suite (`python manage.py test`) after any code or model changes to catch regressions early.
 - **Tip:** Consider using `django-environ` or similar to load settings from a `.env` file for cleaner configuration management.
 - **Tip:** After seeding, visit `/admin/` with the admin credentials to inspect models and relationships.
+- **Tip:** Use `python manage.py test --verbosity=2` for detailed test output during development.
 
 ## Project Structure
 
@@ -149,4 +150,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-02*
