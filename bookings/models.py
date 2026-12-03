@@ -1,6 +1,6 @@
 from django.db import models
 from django.contrib.auth.models import User
-from django.db.models import Q
+from django.db.models import Q, Avg
 from datetime import date
 from typing import List
 
@@ -23,10 +23,12 @@ class RoomType(models.Model):
 
     @property
     def average_rating(self) -> float:
-        reviews = self.reviews.all()
-        if not reviews:
-            return 0.0
-        return round(sum(r.rating for r in reviews) / len(reviews), 1)
+        """Return the average rating from related reviews, or 0.0 if none exist.
+
+        Uses database aggregation for efficiency instead of loading all review objects.
+        """
+        result = self.reviews.aggregate(avg=Avg("rating"))
+        return round(result["avg"] or 0.0, 1)
 
 class Room(models.Model):
     """Individual physical room belonging to a RoomType."""
