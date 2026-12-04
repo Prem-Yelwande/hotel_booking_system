@@ -106,6 +106,7 @@ After running `seed_data.py`, you can test the application using:
 - **Production reminder:** Set `DEBUG = False`, configure `ALLOWED_HOSTS`, and use a proper secret key from environment variables before deploying.
 - For production, use a WSGI server such as Gunicorn (`gunicorn hotel_booking_project.wsgi`) behind a reverse proxy (Nginx/Caddy) instead of the development server.
 - After making changes to models, run `python manage.py makemigrations` followed by `migrate`.
+- **Tip:** Preview migration changes without applying them using `python manage.py makemigrations --dry-run`.
 - Use `python manage.py shell` to interactively explore models and data after seeding.
 - For frontend changes, hard-refresh the browser (Ctrl+Shift+R) to clear cached CSS/JS.
 - **Tip:** Bind the development server to all interfaces with `python manage.py runserver 0.0.0.0:8000` when testing from another device on the same network.
@@ -150,4 +151,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-04*
