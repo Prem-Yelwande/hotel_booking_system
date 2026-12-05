@@ -6,6 +6,7 @@
 #
 # Tip: always use a virtual environment (python -m venv .venv && source .venv/bin/activate)
 # before installing to avoid polluting the system Python.
+# On Windows: .venv\Scripts\activate
 #
 # For production deployments consider pinning an exact version after testing.
 django>=4.2,<6
@@ -21,3 +22,5 @@ django>=4.2,<6
 # 2. python manage.py createsuperuser   # optional, for admin access
 # 3. python manage.py runserver
 # Then visit http://127.0.0.1:8000/
+#
+# Tip: Run tests with `python manage.py test` to verify the setup.
