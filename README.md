@@ -115,6 +115,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** After seeding, visit `/admin/` with the admin credentials to inspect models and relationships.
 - **Tip:** Use `python manage.py test --verbosity=2` for detailed test output during development.
 - **Tip:** Check for outdated packages periodically with `pip list --outdated` and test after any upgrades.
+- **Tip:** Regularly back up `db.sqlite3` (e.g., copy the file) before running migrations or seeding to avoid data loss during development.
 
 ## Project Structure
 
@@ -152,4 +153,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-07*
