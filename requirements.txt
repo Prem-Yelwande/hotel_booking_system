@@ -8,6 +8,8 @@
 # before installing to avoid polluting the system Python.
 # On Windows: .venv\Scripts\activate
 #
+# Recommended Python version: 3.10 or higher for optimal compatibility with Django 4.2+ and modern type hints.
+#
 # For production deployments consider pinning an exact version after testing.
 django>=4.2,<6
 
