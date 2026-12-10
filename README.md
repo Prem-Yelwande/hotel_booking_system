@@ -117,6 +117,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** Check for outdated packages periodically with `pip list --outdated` and test after any upgrades.
 - **Tip:** Regularly back up `db.sqlite3` (e.g., copy the file) before running migrations or seeding to avoid data loss during development.
 - **Tip:** When testing the dark/light mode toggler, use an incognito/private window or hard-refresh to avoid localStorage cache interference.
+- **Tip:** Review Django's official security checklist and release notes before any production deployment.
 
 ## Project Structure
 
@@ -154,4 +155,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-10*
