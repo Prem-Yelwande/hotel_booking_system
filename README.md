@@ -119,6 +119,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** When testing the dark/light mode toggler, use an incognito/private window or hard-refresh to avoid localStorage cache interference.
 - **Tip:** Review Django's official security checklist and release notes before any production deployment.
 - **Tip:** Install `django-debug-toolbar` for richer local debugging of SQL queries and request context.
+- **Tip:** Use the Django admin interface (`/admin/`) after seeding to quickly inspect and edit rooms, bookings, and users without writing custom queries.
 
 ## Project Structure
 
@@ -156,4 +157,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-11*
+*Last updated: 2026-12-13*
