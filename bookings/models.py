@@ -26,6 +26,7 @@ class RoomType(models.Model):
         """Return the average rating from related reviews, or 0.0 if none exist.
 
         Uses database aggregation for efficiency instead of loading all review objects.
+        Rounded to one decimal place for consistent display.
         """
         result = self.reviews.aggregate(avg=Avg("rating"))
         return round(result["avg"] or 0.0, 1)
@@ -44,7 +45,9 @@ class Room(models.Model):
         Check if this room is available during the given dates.
         A room is available if there are no non-cancelled bookings that overlap with the range.
         Overlap check: booking.check_in < check_out and booking.check_out > check_in
+        (half-open interval style — checkout day is free for the next guest).
         """
+        # Exclude cancelled bookings; only active/pending/confirmed/completed matter for occupancy.
         overlapping_bookings = self.bookings.filter(
             ~Q(status="Cancelled"),
             check_in__lt=check_out_date,
