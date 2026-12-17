@@ -121,6 +121,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** Install `django-debug-toolbar` for richer local debugging of SQL queries and request context.
 - **Tip:** Use the Django admin interface (`/admin/`) after seeding to quickly inspect and edit rooms, bookings, and users without writing custom queries.
 - **Tip:** Before deploying, generate a new SECRET_KEY with `python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"` and store it securely in environment variables.
+- **Tip:** Keep a dated copy of `db.sqlite3` (e.g. `db.sqlite3.bak-YYYYMMDD`) before running seed scripts or large migrations so you can easily restore if needed.
 
 ## Project Structure
 
@@ -158,4 +159,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-15*
+*Last updated: 2026-12-17*
