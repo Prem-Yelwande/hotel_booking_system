@@ -124,6 +124,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** Keep a dated copy of `db.sqlite3` (e.g. `db.sqlite3.bak-YYYYMMDD`) before running seed scripts or large migrations so you can easily restore if needed.
 - **Tip:** Use `python manage.py showmigrations` to inspect applied migrations before deploying or debugging schema issues.
 - **Tip:** Periodically copy `db.sqlite3` to a timestamped backup before experimenting with new features.
+- **Tip:** Preview static file collection without writing files using `python manage.py collectstatic --dry-run`.
 
 ## Project Structure
 
