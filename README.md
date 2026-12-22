@@ -125,6 +125,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** Use `python manage.py showmigrations` to inspect applied migrations before deploying or debugging schema issues.
 - **Tip:** Periodically copy `db.sqlite3` to a timestamped backup before experimenting with new features.
 - **Tip:** Preview static file collection without writing files using `python manage.py collectstatic --dry-run`.
+- **Tip:** Run `python manage.py check` after any settings or configuration change to catch issues early.
 
 ## Project Structure
 
@@ -162,4 +163,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-20*
+*Last updated: 2026-12-22*
