@@ -127,6 +127,7 @@ After running `seed_data.py`, you can test the application using:
 - **Tip:** Preview static file collection without writing files using `python manage.py collectstatic --dry-run`.
 - **Tip:** Run `python manage.py check` after any settings or configuration change to catch issues early.
 - **Tip:** Create a dated backup of `db.sqlite3` before any experimental model changes: `cp db.sqlite3 db.sqlite3.bak-$(date +%Y%m%d)`.
+- **Tip:** The Django development server is single-threaded and intended only for local demos; do not use it for concurrent load testing or any production traffic.
 
 ## Project Structure
 
@@ -164,4 +165,4 @@ The test accounts above use simple passwords for local development only. Never u
 Contributions are welcome! Small improvements, bug fixes, and documentation updates are appreciated. Please open a pull request with a clear description of the change. Run the test suite before submitting.
 
 ---
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-24*
