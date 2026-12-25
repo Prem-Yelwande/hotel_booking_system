@@ -29,3 +29,4 @@ django>=4.2,<6
 # Then visit http://127.0.0.1:8000/
 #
 # Tip: Run tests with `python manage.py test` to verify the setup.
+# Tip: After migrate, run `python manage.py check` to catch configuration issues early.
