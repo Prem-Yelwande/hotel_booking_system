@@ -22,6 +22,9 @@ django>=4.2,<6
 # Production tip: also install gunicorn and set DEBUG=False, ALLOWED_HOSTS, and a strong SECRET_KEY via environment variables.
 # gunicorn>=21.0   # recommended WSGI server for production
 #
+# For serving static files efficiently in production, consider WhiteNoise:
+# whitenoise>=6.6
+#
 # After installing dependencies:
 # 1. python manage.py migrate
 # 2. python manage.py createsuperuser   # optional, for admin access
@@ -30,3 +33,4 @@ django>=4.2,<6
 #
 # Tip: Run tests with `python manage.py test` to verify the setup.
 # Tip: After migrate, run `python manage.py check` to catch configuration issues early.
+# Tip: For reproducible installs in CI/CD, consider using pip-tools (pip-compile) to lock versions.
