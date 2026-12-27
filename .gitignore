@@ -25,3 +25,7 @@ ENV/
 *.sln
 *.swp
 .DS_Store
+
+# Logs and temporary backups
+*.log
+*.bak
