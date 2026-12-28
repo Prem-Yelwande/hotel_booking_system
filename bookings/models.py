@@ -48,6 +48,7 @@ class Room(models.Model):
         (half-open interval style — checkout day is free for the next guest).
         """
         # Exclude cancelled bookings; only active/pending/confirmed/completed matter for occupancy.
+        # Note: This assumes check_in_date < check_out_date; callers should validate dates first.
         overlapping_bookings = self.bookings.filter(
             ~Q(status="Cancelled"),
             check_in__lt=check_out_date,
@@ -81,6 +82,11 @@ class Booking(models.Model):
 
     @property
     def duration_nights(self) -> int:
+        """Return the number of nights for this booking.
+
+        Uses max(..., 1) so a same-day check-in/out is treated as at least one night
+        for pricing purposes. Callers should still enforce check_out > check_in.
+        """
         delta = self.check_out - self.check_in
         return max(delta.days, 1)  # Ensure at least 1 night
 
