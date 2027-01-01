@@ -92,6 +92,11 @@ class Booking(models.Model):
 
     @property
     def can_be_cancelled(self) -> bool:
+        """Return True if the booking can still be cancelled by the user.
+
+        Cancellation is allowed only for Pending or Confirmed bookings
+        whose check-in date is still in the future.
+        """
         # Can only cancel if booking starts in the future and isn't already cancelled or completed
         return self.status in ["Pending", "Confirmed"] and self.check_in > date.today()
 
